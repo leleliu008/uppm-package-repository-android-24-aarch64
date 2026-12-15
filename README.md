@@ -1,0 +1,1 @@
+# uppm-package-repository-android-24-aarch64
