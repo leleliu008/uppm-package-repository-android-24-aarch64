@@ -1,0 +1,5 @@
+summary: Manage compile and link flags for libraries
+webpage: https://freedesktop.org/wiki/Software/pkg-config
+version: 0.29.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/pkg-config-0.29.2-android-24-arm64-v8a.release.tar.xz
+bin-sha: d8ee389b194964a0f059278a9714dc223f76e76ed06ee572e76f2dab9404e35f

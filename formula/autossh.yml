@@ -1,0 +1,5 @@
+summary: Automatically restart SSH sessions and tunnels
+webpage: https://www.harding.motd.ca/autossh/
+version: 1.4g
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/autossh-1.4g-android-24-arm64-v8a.release.tar.xz
+bin-sha: 6a7cd3648526ea49fdc0d67a72121bc0e992834a06521dbe2c81003310e66a0f

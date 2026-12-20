@@ -1,0 +1,5 @@
+summary: A free and open source distributed version control system with speed and efficiency
+webpage: https://git-scm.com/
+version: 2.56.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/git-2.56.1-android-24-arm64-v8a.release.tar.xz
+bin-sha: 63a1e07365fe25b47ded57cae29ad9b2e5378ccbc45127e1242a3c42cdadda60

@@ -1,0 +1,5 @@
+summary: Library for querying compressed XML metadata
+webpage: https://github.com/hughsie/libxmlb
+version: 0.3.30
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libxmlb-0.3.30-android-24-arm64-v8a.release.tar.xz
+bin-sha: 17de612d3c42985295752e3f49a378b174b448b948d9a631861bba7a7478b444

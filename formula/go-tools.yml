@@ -1,0 +1,5 @@
+summary: A state-of-the-art linter for the Go programming language
+webpage: https://github.com/dominikh/go-tools
+version: 2026.2.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/go-tools-2026.2.2-android-24-arm64-v8a.release.tar.xz
+bin-sha: 0e8c91af6ac8b88845c2a570121355c933a60ce3c28d72718c4ed867878d17a7

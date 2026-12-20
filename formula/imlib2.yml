@@ -1,0 +1,5 @@
+summary: Image loading and rendering library
+webpage: https://sourceforge.net/projects/enlightenment/
+version: 1.13.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/imlib2-1.13.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: de63ca814573a294dfb3c701f73a12badc95ef9ead42dd7206b21c3c26e65d11

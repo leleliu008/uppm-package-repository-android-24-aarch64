@@ -1,0 +1,5 @@
+summary: Human-friendly and fast alternative to cut and (sometimes) awk
+webpage: https://github.com/theryangeary/choose
+version: 1.3.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/choose-1.3.7-android-24-arm64-v8a.release.tar.xz
+bin-sha: cfe6b97dfdfc7e00eb6d72051081773d87ae1d523a234b5f721a7cf6692dea09

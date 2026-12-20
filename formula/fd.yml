@@ -1,0 +1,5 @@
+summary: A simple, fast and user-friendly alternative to find(1)
+webpage: https://github.com/sharkdp/fd
+version: 10.5.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/fd-10.5.2-android-24-arm64-v8a.release.tar.xz
+bin-sha: 9a89bede0e42acf9019aadbb8779ecbb88779a3b6ec95b529ff457d91b3c5a8f

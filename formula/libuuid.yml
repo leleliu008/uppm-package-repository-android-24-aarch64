@@ -1,0 +1,5 @@
+summary: DCE compatible Universally Unique Identifier library
+webpage: https://mirrors.edge.kernel.org/
+version: 2.42.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libuuid-2.42.4-android-24-arm64-v8a.release.tar.xz
+bin-sha: 71ce97b3e37bdd5a43feca46001a05ad1f4e1ac043b9d131f851c06866828e23

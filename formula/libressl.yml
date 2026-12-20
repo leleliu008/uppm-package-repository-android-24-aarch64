@@ -1,0 +1,5 @@
+summary: Version of the SSL/TLS protocol forked from OpenSSL
+webpage: https://www.libressl.org/
+version: 4.4.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libressl-4.4.1-android-24-arm64-v8a.release.tar.xz
+bin-sha: 1afe56263ac9a747fb24cad6ef16986bf73bfd4c024b5c9ab34da5ad1aba1ef8

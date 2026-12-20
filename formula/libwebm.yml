@@ -1,0 +1,5 @@
+summary: WebM container
+webpage: https://www.webmproject.org/
+version: 1.0.0.32
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libwebm-1.0.0.32-android-24-arm64-v8a.release.tar.xz
+bin-sha: 1e1ba87d69ae6d10f73b3f8a29996377602fb250b7975dc91eb19d9383858d2f

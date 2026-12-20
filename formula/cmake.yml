@@ -1,0 +1,5 @@
+summary: Cross-platform make
+webpage: https://www.cmake.org/
+version: 4.5.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/cmake-4.5.1-android-24-arm64-v8a.release.tar.xz
+bin-sha: 7d98aef2c4d50502d9669e7e4515c5416f1695d0e866460015b8005df021fabd

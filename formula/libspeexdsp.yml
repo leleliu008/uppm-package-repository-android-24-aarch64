@@ -1,0 +1,5 @@
+summary: Speex audio processing library
+webpage: https://github.com/xiph/speexdsp
+version: 1.2.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libspeexdsp-1.2.1-android-24-arm64-v8a.release.tar.xz
+bin-sha: 8b047783b211353de0c16b4c3f317589c986ffedd0ea1c72b5be36d4bc212c78

@@ -1,0 +1,5 @@
+summary: ID3 tag manipulation library
+webpage: https://codeberg.org/tenacityteam/libid3tag
+version: 0.16.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libid3tag-0.16.4-android-24-arm64-v8a.release.tar.xz
+bin-sha: d10d8a81646b07c7b08126085759dd03a6c2ce076c9cd7d94aae655d3c12b165

@@ -1,0 +1,5 @@
+summary: An open source library to extract data from Excel .xls files
+webpage: https://www.gaia-gis.it/fossil/freexl/index
+version: 2.0.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libfreexl-2.0.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 320262c1c5f15f7b4f37f04d7a4ec39110a7aaa7374aa168b5ea7b035d4c2532

@@ -1,0 +1,5 @@
+summary: A command-line tool to do a deep clean and optimize your macOS
+webpage: https://github.com/tw93/Mole
+version: V1.77.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/mole-V1.77.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 8a294dc4ebed097797f0cf60972d129f413557c147b99fd595881c612c220f69

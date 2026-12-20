@@ -1,0 +1,5 @@
+summary: Universal Prebuild Package Manager
+webpage: https://github.com/leleliu008/uppm
+version: 0.15.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/uppm-0.15.4-android-24-arm64-v8a.release.tar.xz
+bin-sha: 02e4446f80907a9d327af9292601ebaa962aa45fa1f4a49e061c19508acb7649

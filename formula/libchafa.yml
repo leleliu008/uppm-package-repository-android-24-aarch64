@@ -1,0 +1,5 @@
+summary: library to convert all kinds of images to ANSI/Unicode characters
+webpage: https://hpjansson.org/chafa/
+version: 1.18.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libchafa-1.18.3-android-24-arm64-v8a.release.tar.xz
+bin-sha: 0fa61fd6be656181b74c6e93fd256524075917026e675e15879ad3a99b3ffd2b

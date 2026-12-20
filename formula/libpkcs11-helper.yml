@@ -1,0 +1,5 @@
+summary: Library to simplify the interaction with PKCS#11
+webpage: https://github.com/OpenSC/pkcs11-helper
+version: 1.31.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libpkcs11-helper-1.31.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 4cfcebc7b6d1166a537e8a48f2885855c0c7a0f0a4b98b9c00ee7b5c613f0d14

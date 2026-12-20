@@ -1,0 +1,5 @@
+summary: A fast, async, resource-friendly link checker
+webpage: https://github.com/lycheeverse/lychee
+version: 0.24.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/lychee-0.24.2-android-24-arm64-v8a.release.tar.xz
+bin-sha: e58b204a8fc4d6316b49682cce27a7fe82c91d4fad6200b78fa9370bc4d03ff8

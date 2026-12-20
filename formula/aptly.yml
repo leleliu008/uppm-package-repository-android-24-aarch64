@@ -1,0 +1,5 @@
+summary: Swiss army knife for Debian repository management
+webpage: https://www.aptly.info/
+version: 1.6.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/aptly-1.6.3-android-24-arm64-v8a.release.tar.xz
+bin-sha: d1108fd0da87ecbbdd26119592a33b3da88158d921c0db590b14f6b7dde3b559

@@ -1,0 +1,5 @@
+summary: Terminal Epub reader
+webpage: https://github.com/aeosynth/bk
+version: 0.6.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/bk-0.6.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 04246b449c8592eecd50cd459b5e4d1938a39adb4e3fc68b079418055182a839

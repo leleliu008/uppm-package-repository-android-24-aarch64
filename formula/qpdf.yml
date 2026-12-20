@@ -1,0 +1,5 @@
+summary: A command-line tool that performs content-preserving transformations on PDF files
+webpage: https://github.com/qpdf/qpdf
+version: 12.4.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/qpdf-12.4.3-android-24-arm64-v8a.release.tar.xz
+bin-sha: 08c39a0cc6301502739ed79ac381f6e1fba843a5330c220238756cadc1777327

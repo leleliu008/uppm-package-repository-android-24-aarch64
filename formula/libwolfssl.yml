@@ -1,0 +1,5 @@
+summary: A lightweight, portable SSL library written in C
+webpage: https://www.wolfssl.com
+version: 5.9.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libwolfssl-5.9.4-android-24-arm64-v8a.release.tar.xz
+bin-sha: fb49d3f9e321026ca52405ab9b0297200a208fcd159337158f7df39cb9f31ccc

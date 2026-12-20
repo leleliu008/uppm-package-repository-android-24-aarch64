@@ -1,0 +1,5 @@
+summary: Data interchange format and capability-based RPC system
+webpage: https://capnproto.org/
+version: 1.6.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libcapnp-1.6.1-android-24-arm64-v8a.release.tar.xz
+bin-sha: 59099a815780b3d7d96d6eec3e1b91a2de46d1a0bac75b3a3aece85b2b15e6ec

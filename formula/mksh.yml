@@ -1,0 +1,5 @@
+summary: MirBSD Korn Shell
+webpage: https://mbsd.evolvis.org/mksh.htm
+version: 59c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/mksh-59c-android-24-arm64-v8a.release.tar.xz
+bin-sha: dbf2da1ab20d3673220766780c633464adf5d35899ad63e32fba30091a4ef92f

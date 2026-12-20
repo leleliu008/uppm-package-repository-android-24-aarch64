@@ -1,0 +1,5 @@
+summary: A fast TCP/UDP tunnel over HTTP
+webpage: https://github.com/jpillora/chisel
+version: 1.12.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/chisel-1.12.1-android-24-arm64-v8a.release.tar.xz
+bin-sha: 56ad3dd6db03484b27b4e6f5a2b65dfae1c57c13b07bacb62b854763a105e71c

@@ -1,0 +1,5 @@
+summary: Library for JPEG-2000 image manipulation
+webpage: https://www.openjpeg.org/
+version: 2.5.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libopenjpeg-2.5.4-android-24-arm64-v8a.release.tar.xz
+bin-sha: 783fc73b9d2e85d9f913d7258270a39531f049e0ddc8bd2c9e529605be98f762

@@ -1,0 +1,5 @@
+summary: CSS parser and selection engine
+webpage: https://www.netsurf-browser.org/projects/libcss/
+version: 0.9.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libcss-0.9.2-android-24-arm64-v8a.release.tar.xz
+bin-sha: 058319ae39c1883743b2e6f933ade79c3b0c26b57794551040caba53ecd7342e

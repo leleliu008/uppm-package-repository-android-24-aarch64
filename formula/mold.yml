@@ -1,0 +1,5 @@
+summary: Modern Linker
+webpage: https://github.com/rui314/mold
+version: 3.0.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/mold-3.0.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 1d28b0f4891225bdc1743abbb48549b2988e9cfc5e8e17c1e9e45b695975a759

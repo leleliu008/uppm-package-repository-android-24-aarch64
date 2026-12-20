@@ -1,0 +1,5 @@
+summary: Terminal file manager
+webpage: https://github.com/gokcehan/lf
+version: r42
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/lf-r42-android-24-arm64-v8a.release.tar.xz
+bin-sha: 0e7bcc415274178b1b020a4a2fc6fac2144a3381a22ff14a052743efb68f2270

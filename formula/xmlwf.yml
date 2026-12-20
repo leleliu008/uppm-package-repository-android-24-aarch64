@@ -1,0 +1,5 @@
+summary: A command line tool to determine if an XML document is well-formed
+webpage: https://libexpat.github.io
+version: 2.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/xmlwf-2.11.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: e8e749399de444d53ec21c8d7daed037a10e94f5578c6f8bf54d0ec1297433d5

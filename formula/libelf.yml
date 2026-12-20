@@ -1,0 +1,5 @@
+summary: C library to read, create and modify ELF binary files
+webpage: https://manpath.be/osol9/3lib/libelf
+version: 0.8.13
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libelf-0.8.13-android-24-arm64-v8a.release.tar.xz
+bin-sha: ff6d509ea2e9b04f2ee66e9e536c7c8f1f4f82f4d06e8e2220eb0c84427ef066

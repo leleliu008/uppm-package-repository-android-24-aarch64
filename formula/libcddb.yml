@@ -1,0 +1,5 @@
+summary: CDDB server access library
+webpage: https://libcddb.sourceforge.io
+version: 1.3.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libcddb-1.3.2-android-24-arm64-v8a.release.tar.xz
+bin-sha: 49af46dd90aeb3d6f037c4872895afc743531c89a9b2d5dca631b959bb59fb1a

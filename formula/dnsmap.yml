@@ -1,0 +1,5 @@
+summary: Passive DNS network mapper (a.k.a. subdomains bruteforcer)
+webpage: https://github.com/resurrecting-open-source-projects/dnsmap
+version: 0.36
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/dnsmap-0.36-android-24-arm64-v8a.release.tar.xz
+bin-sha: 8e8874c9ef83da7675b816cda58c5fe295604a7cdfcf177ead6367349e7f5636

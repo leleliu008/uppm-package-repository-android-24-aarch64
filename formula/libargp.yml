@@ -1,0 +1,5 @@
+summary: Standalone version of arguments parsing functions from GLIBC
+webpage: https://www.lysator.liu.se/~nisse/misc/
+version: 1.5.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libargp-1.5.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 28aab3d5e1860ca20a30ad507d2cb1502f2f448e8e6dc8be6833283c6ba34bf0

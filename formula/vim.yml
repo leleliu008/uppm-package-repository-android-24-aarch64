@@ -1,0 +1,5 @@
+summary: Vi IMproved - enhanced vi editor
+webpage: https://www.vim.org/
+version: 9.2.1541
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/vim-9.2.1541-android-24-arm64-v8a.release.tar.xz
+bin-sha: 4ccc36cd993a1494516828644a63ae287dcc155c3f07a8a196a6e40f88a6c03e

@@ -1,0 +1,5 @@
+summary: A simple wrapper around libcurl for C++ Requests
+webpage: https://docs.libcpr.org/
+version: 1.15.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libcpr-1.15.1-android-24-arm64-v8a.release.tar.xz
+bin-sha: 4153d620eb4dae8c781b7ba7f8cf76bcc2c8fff3185ca4dfd349d5bf4904f2b0

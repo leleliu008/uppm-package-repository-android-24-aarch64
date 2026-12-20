@@ -1,0 +1,5 @@
+summary: BSD tar
+webpage: https://www.libarchive.org/
+version: 3.8.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/bsdtar-3.8.11-android-24-arm64-v8a.release.tar.xz
+bin-sha: e7b2212a6f9126eb8315915b0ea5075d4a8e13b9d1f83fcbbb1c2f6b8107d505

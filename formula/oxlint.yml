@@ -1,0 +1,5 @@
+summary: A suite of high-performance tools for JavaScript and TypeScript written in Rust
+webpage: https://oxc.rs/
+version: 1.98.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/oxlint-1.98.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: cfc1e3c74aa64e41a6eed6d826c7120e803bfeba4301aed800132d4ef57dc4e9

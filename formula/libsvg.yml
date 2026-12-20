@@ -1,0 +1,5 @@
+summary: Library for SVG files
+webpage: https://cairographics.org/
+version: 0.1.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libsvg-0.1.4-android-24-arm64-v8a.release.tar.xz
+bin-sha: 3404ab9686e1bca4a8353024bdb6ca075f25162551594d4c1e60352c1680ee8c

@@ -1,0 +1,5 @@
+summary: Packet(TCP/IP) Capture library
+webpage: https://www.tcpdump.org/
+version: 1.11.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libpcap-1.11.1-android-24-arm64-v8a.release.tar.xz
+bin-sha: d0cd8b1e2a52d69ee3023a3ecd74451173996080d9e84b2b24741e14d2a058e3

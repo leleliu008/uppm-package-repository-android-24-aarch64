@@ -1,0 +1,5 @@
+summary: Convert pixel information into colored ASCII art
+webpage: http://caca.zoy.org/wiki/libcaca
+version: 0.99.beta20
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libcaca-0.99.beta20-android-24-arm64-v8a.release.tar.xz
+bin-sha: 0c2d4a37a6bfc2a7c60fda3c4d9eaaa3c123fb6af5fa0b402973c5fa9b5c3418

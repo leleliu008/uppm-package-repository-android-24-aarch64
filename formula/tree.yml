@@ -1,0 +1,5 @@
+summary: Display directories as trees (with optional color/HTML output)
+webpage: https://oldmanprogrammer.net/source.php?dir=projects/tree
+version: 2.3.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/tree-2.3.2-android-24-arm64-v8a.release.tar.xz
+bin-sha: 537cc247866ac5807ca148e7a186f3404b1ca61be1b981dc6dced1fe1b974cc4

@@ -1,0 +1,5 @@
+summary: Color management solution geared towards motion picture production
+webpage: https://opencolorio.org/
+version: 2.6.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/opencolorio-2.6.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: ce7aaa3601c55b7f342e087804285724925e9c43e02a01fbc2aa19d0fd2292e9

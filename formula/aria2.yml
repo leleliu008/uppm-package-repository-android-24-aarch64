@@ -1,0 +1,5 @@
+summary: A lightweight multi-protocol & multi-source, cross platform download utility
+webpage: https://aria2.github.io
+version: 1.37.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/aria2-1.37.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 323084008c77ae0a00dcbd9d125ac294a8d159df4c71e16e545139d24c98499d

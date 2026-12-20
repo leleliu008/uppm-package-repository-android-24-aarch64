@@ -1,0 +1,5 @@
+summary: A simple hex viewer for the terminal
+webpage: https://github.com/sharkdp/hexyl
+version: 0.17.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/hexyl-0.17.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 75ed1d5a6b97bf80250c4ae8e80c50c78bb0b81c79a9fc41ef7e06ccc9d1e83c

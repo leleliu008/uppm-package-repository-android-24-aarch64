@@ -1,0 +1,5 @@
+summary: A modern, portable, easy to use crypto library
+webpage: https://libsodium.org/
+version: 1.0.22
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libsodium-1.0.22-android-24-arm64-v8a.release.tar.xz
+bin-sha: e84ed0eb71fea7963822104e05fc87e0f9e3e32a415c404f2b9d86231b74dac4

@@ -1,0 +1,5 @@
+summary: C++ network sniffing, packet parsing and crafting framework
+webpage: https://pcapplusplus.github.io
+version: 26.07
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/pcapplusplus-26.07-android-24-arm64-v8a.release.tar.xz
+bin-sha: 9f3dfb04b34da7775bd0b5b8faaea091c2baa6a1a901dec89a31fab789a646eb

@@ -1,0 +1,5 @@
+summary: Generate C-based recognizers from regular expressions
+webpage: https://re2c.org/
+version: 4.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libre2c-4.6-android-24-arm64-v8a.release.tar.xz
+bin-sha: e6aed61eb950dcfb6c6cd39acf2431a8d79f844618e862ad8363aa2092de0eda

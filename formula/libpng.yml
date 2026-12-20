@@ -1,0 +1,5 @@
+summary: Library for manipulating PNG images
+webpage: http://www.libpng.org/pub/png/libpng.html
+version: 1.6.59
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libpng-1.6.59-android-24-arm64-v8a.release.tar.xz
+bin-sha: 2a510e919bf3510edc69f29b586262067b4ac91d253e6d4a31e53e880a560bf5

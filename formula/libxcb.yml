@@ -1,0 +1,5 @@
+summary: X.Org Interface to the X Window System protocol
+webpage: https://xorg.freedesktop.org/
+version: 1.17.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-24-aarch64/releases/download/2026.12.20.1/libxcb-1.17.0-android-24-arm64-v8a.release.tar.xz
+bin-sha: 46d3b7f1e37594c2728bb7a4c07ffbd0ad46fc4b2e831916e390c6a5dcf0c4c6
